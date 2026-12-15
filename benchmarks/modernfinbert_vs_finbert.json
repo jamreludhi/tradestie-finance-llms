@@ -1,0 +1,74 @@
+{
+  "finbert_baseline": {
+    "overall_acc": 67.0,
+    "overall_macro_f1": 65.0,
+    "by_category": {
+      "ai_capex_and_moat_efficiency": {
+        "n": 50,
+        "acc": 66.0,
+        "macro_f1": 55.56
+      },
+      "beat_and_lower_guidance": {
+        "n": 50,
+        "acc": 68.0,
+        "macro_f1": 56.0
+      },
+      "fed_macro_and_credit_nuance": {
+        "n": 50,
+        "acc": 68.0,
+        "macro_f1": 56.0
+      },
+      "long_context_10q_excerpts": {
+        "n": 50,
+        "acc": 34.0,
+        "macro_f1": 16.92
+      },
+      "options_flow_and_market_structure": {
+        "n": 50,
+        "acc": 82.0,
+        "macro_f1": 80.68
+      },
+      "standard_corporate_filings": {
+        "n": 50,
+        "acc": 84.0,
+        "macro_f1": 83.39
+      }
+    }
+  },
+  "modernfinbert": {
+    "overall_acc": 90.33,
+    "overall_macro_f1": 90.27,
+    "by_category": {
+      "ai_capex_and_moat_efficiency": {
+        "n": 50,
+        "acc": 100.0,
+        "macro_f1": 100.0
+      },
+      "beat_and_lower_guidance": {
+        "n": 50,
+        "acc": 100.0,
+        "macro_f1": 100.0
+      },
+      "fed_macro_and_credit_nuance": {
+        "n": 50,
+        "acc": 64.0,
+        "macro_f1": 63.46
+      },
+      "long_context_10q_excerpts": {
+        "n": 50,
+        "acc": 100.0,
+        "macro_f1": 100.0
+      },
+      "options_flow_and_market_structure": {
+        "n": 50,
+        "acc": 88.0,
+        "macro_f1": 87.86
+      },
+      "standard_corporate_filings": {
+        "n": 50,
+        "acc": 90.0,
+        "macro_f1": 89.55
+      }
+    }
+  }
+}
