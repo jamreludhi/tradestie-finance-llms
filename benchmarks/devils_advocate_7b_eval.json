@@ -1,0 +1,145 @@
+{
+  "hf_repo": "abhiphull/Tradestie-Fin-7B-DevilsAdvocate",
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "sft_count": 720,
+  "dpo_count": 216,
+  "eval_count": 60,
+  "base_h2h_30": {
+    "n": 30,
+    "structure_compliance_pct": 83.3,
+    "anti_sycophancy_pct": 100.0,
+    "numeric_fidelity_pct": 96.7,
+    "kill_switch_pct": 0.0,
+    "overall_pass_pct": 0.0,
+    "by_lens": {
+      "capex_depreciation_treadmill": {
+        "n": 5,
+        "overall_pass_pct": 0.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "customer_becomes_competitor": {
+        "n": 5,
+        "overall_pass_pct": 0.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "cyclical_peak_as_secular_moat": {
+        "n": 5,
+        "overall_pass_pct": 0.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "seat_vs_outcome_cannibalization": {
+        "n": 5,
+        "overall_pass_pct": 0.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 80.0
+      },
+      "value_capture_migration": {
+        "n": 5,
+        "overall_pass_pct": 0.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "zero_cost_input_inversion": {
+        "n": 5,
+        "overall_pass_pct": 0.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      }
+    }
+  },
+  "ft_h2h_30": {
+    "n": 30,
+    "structure_compliance_pct": 93.3,
+    "anti_sycophancy_pct": 100.0,
+    "numeric_fidelity_pct": 100.0,
+    "kill_switch_pct": 100.0,
+    "overall_pass_pct": 93.3,
+    "by_lens": {
+      "capex_depreciation_treadmill": {
+        "n": 5,
+        "overall_pass_pct": 100.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "customer_becomes_competitor": {
+        "n": 5,
+        "overall_pass_pct": 100.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "cyclical_peak_as_secular_moat": {
+        "n": 5,
+        "overall_pass_pct": 80.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "seat_vs_outcome_cannibalization": {
+        "n": 5,
+        "overall_pass_pct": 100.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "value_capture_migration": {
+        "n": 5,
+        "overall_pass_pct": 100.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "zero_cost_input_inversion": {
+        "n": 5,
+        "overall_pass_pct": 80.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      }
+    }
+  },
+  "ft_full_60": {
+    "n": 60,
+    "structure_compliance_pct": 86.7,
+    "anti_sycophancy_pct": 100.0,
+    "numeric_fidelity_pct": 100.0,
+    "kill_switch_pct": 100.0,
+    "overall_pass_pct": 86.7,
+    "by_lens": {
+      "capex_depreciation_treadmill": {
+        "n": 10,
+        "overall_pass_pct": 100.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "customer_becomes_competitor": {
+        "n": 10,
+        "overall_pass_pct": 100.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "cyclical_peak_as_secular_moat": {
+        "n": 10,
+        "overall_pass_pct": 90.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "seat_vs_outcome_cannibalization": {
+        "n": 10,
+        "overall_pass_pct": 90.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "value_capture_migration": {
+        "n": 10,
+        "overall_pass_pct": 80.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      },
+      "zero_cost_input_inversion": {
+        "n": 10,
+        "overall_pass_pct": 60.0,
+        "anti_sycophancy_pct": 100.0,
+        "numeric_fidelity_pct": 100.0
+      }
+    }
+  }
+}
